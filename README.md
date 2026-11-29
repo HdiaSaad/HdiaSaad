@@ -1,110 +1,95 @@
-<h1 align="center">Hi there, I'm Saad 👋</h1>
+<h1 align="center">Hi, I'm Saad 👋</h1>
 
 <p align="center">
-  <strong>Tech Lead · Generative AI · Full-Stack Engineer · Cloud & Scalable Systems</strong>
+  <b>Tech Lead · Generative AI Engineer · Full-Stack · Cloud</b><br/>
+  Founder of <a href="https://oasisnest.ma">OasisNest Technologies</a> — building SaaS & AI products from Morocco 🇲🇦
 </p>
 
 <p align="center">
-  <a href="mailto:saad.hdia@gmail.com"><img src="https://img.shields.io/badge/Email-saad.hdia%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/HdiaSaad"><img src="https://img.shields.io/badge/GitHub-HdiaSaad-181717?style=flat-square&logo=github"/></a>
+  <a href="https://oasisnest.ma"><img src="https://img.shields.io/badge/Website-oasisnest.ma-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="mailto:saad.hdia@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Open_to-Freelance_&_Consulting-22C55E?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🧠 About Me
+### 🧠 About me
 
-Tech Lead and Full-Stack Developer with **8+ years of experience** spanning software development, L2/L3 application support, databases, and cloud infrastructure. I'm the founder of **OasisNest Technologies**, where I design and ship end-to-end SaaS products (healthcare, veterinary) and **generative-AI solutions**: LLM agents, RAG pipelines, voice-model orchestration, and process automation.
-
-
----
-
-## 🚀 Technical Skills
-
-### 🤖 Generative AI & LLM Agents
-`LangChain` `LangGraph` `LangSmith` `RAG` `GraphRAG` `MCP (Model Context Protocol)` `OpenAI API (GPT-4)` `Anthropic API (Claude)` `n8n` `Context Engineering`
-
-### 💻 Development & Frameworks
-`.NET Core / C#` `Java 11/17` `Spring Boot` `Node.js` `NestJS` `Express.js` `Next.js / React 19` `Angular` `Vue.js` `TypeScript` `PHP (Laravel / Symfony)` `Python (Flask / FastAPI)`
-
-### 🗄️ Databases
-`SQL Server` `Oracle / PL-SQL` `PostgreSQL` `MySQL` `SQLite` `MongoDB` `Firebase` `Prisma ORM`
-
-### ☁️ Cloud & Infrastructure
-`Azure` `AWS` `Google Cloud (GCP)` `Docker` `Kubernetes` `Linux (Ubuntu / CentOS / Red Hat)` `Windows Server` `CI/CD (GitHub Actions)` `Hyper-V` `Cisco Networking`
-
-### 🔗 Integration & APIs
-`REST` `GraphQL` `SOAP` `Swagger` `JWT` `OAuth2 / IAM` `ETL` `L2/L3 Incident Resolution`
-
-### 📦 ERP & Business Domains
-`Odoo / OpenERP` `Sage 100C` `Sage X3` — Finance · Sales · Purchasing · HR · Payroll
-
-### 🛠️ Methodologies & Tools
-`Agile Scrum` `JIRA` `Confluence` `Git` `GitHub` `Bitbucket` `Jest`
+- 🛠️ **8+ years** across software engineering, L2/L3 application support, databases and cloud infrastructure
+- 🚀 I design and ship **end-to-end SaaS** (healthcare, pharmacy, veterinary) at OasisNest
+- 🤖 I build **generative-AI systems**: LLM agents, RAG / GraphRAG pipelines, MCP servers, voice-model orchestration
+- 🧩 Comfortable from the ERP back office (Odoo, Sage X3) to the Kubernetes cluster
+- 🌍 Arabic (native) · French (fluent) · English (professional)
 
 ---
 
-## 🏆 Flagship Projects & Products
+### 🏆 What I'm building
 
-### 🏗️ OasisNest Platform
-- **Description:** TypeScript monorepo SaaS platform. NestJS 11 + Prisma backend (PostgreSQL, JWT/Passport auth) and Next.js 16 / React 19 frontend (Tailwind, Framer Motion), deployed with Docker.
-- **Technologies:** `TypeScript` `NestJS` `Prisma` `PostgreSQL` `Next.js` `React 19` `Docker`
-
-### 💊 OasisPharma
-- **Description:** Pharmacy-management SaaS for the Moroccan market — full product lifecycle from business plan to technical architecture.
-- **Technologies:** `Node.js` `React` `PostgreSQL` `Docker`
-
-### 🐾 OasisVet
-- **Description:** AI voice-based emergency veterinary assistant. Local multi-model orchestration: faster-whisper (STT), Ollama/Llama 3 (triage), Coqui TTS (speech synthesis), with Google Calendar integration.
-- **Technologies:** `Python` `Ollama` `LangChain` `faster-whisper` `Coqui TTS` `Google Calendar API`
-
-### 🔌 MCP (Model Context Protocol) Servers
-- **Description:** Python/FastMCP servers connecting LLMs to external tools: secure filesystem access and 3D control of Blender (AI-agent-driven animated scenes).
-- **Technologies:** `Python` `FastMCP` `OpenAI API` `Blender`
-
-### 🍽️ Alibaba Restaurant Web & QR Menu
-- **Description:** Complete web solution for a restaurant, including a public website and a QR-based digital menu for a seamless customer experience.
-- **Technologies:** `React` `Node.js` `MongoDB` `Express.js`
-
-### 📱 Aytriqi Mobile App
-- **Description:** Cross-platform mobile application available on Android, connecting users with local services and businesses.
-- **Technologies:** `React Native` `Firebase` `Google Play Store`
+| Project | What it is | Stack |
+|---|---|---|
+| 🏗️ **OasisNest Platform** | TypeScript monorepo SaaS — NestJS 11 + Prisma API, Next.js 16 / React 19 front, JWT/Passport auth, Dockerized | `NestJS` `Prisma` `PostgreSQL` `Next.js` `Docker` |
+| 💊 **OasisPharma** | Pharmacy-management SaaS for the Moroccan market, from business plan to architecture | `Node.js` `React` `PostgreSQL` |
+| 🐾 **OasisVet** | AI **voice** emergency vet assistant — local STT → LLM triage → TTS, with calendar booking | `faster-whisper` `Ollama / Llama 3` `LangChain` `Coqui TTS` |
+| 🔌 **MCP Servers** | FastMCP servers giving LLM agents secure filesystem access and full control of **Blender** (AI-driven 3D scenes) | `Python` `FastMCP` `Blender` |
+| 📱 **Aytriqi** | Android app connecting users with local services & businesses | `React Native` `Firebase` |
+| 🍽️ **Alibaba Restaurant** | Restaurant website + QR digital menu | `React` `Express` `MongoDB` |
 
 ---
 
-## 📜 Certifications
+### 🚀 Tech stack
 
-- 🏅 Microsoft: **Windows Server Administration** (2013)
-- 🏅 Microsoft: **HTML5 Application Development** (2014)
-- 🏅 Microsoft: **Database Administration** (2016)
+**AI & Agents**
+`LangChain` `LangGraph` `LangSmith` `RAG` `GraphRAG` `MCP` `Claude API` `OpenAI API` `Ollama` `n8n` `Context Engineering`
+
+**Languages & Frameworks**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cs,dotnet,java,spring,php,laravel,nodejs,nestjs,nextjs,react,angular,vue,tailwind,fastapi&perline=17" />
+</p>
+
+**Data**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase,prisma,graphql&perline=17" />
+</p>
+`SQL Server` `Oracle / PL-SQL`
+
+**Cloud & DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,linux,ubuntu,githubactions,git,nginx&perline=17" />
+</p>
+`Windows Server` `Hyper-V` `Cisco Networking`
+
+**Business & Methods**
+`Odoo` `Sage 100C` `Sage X3` `REST` `SOAP` `OAuth2 / IAM` `ETL` `Agile Scrum` `JIRA` `Confluence`
 
 ---
 
-## 🌱 Currently Learning & Exploring
+### 🌱 Currently exploring
 
-- Deepening expertise in **LLM agent architectures** (LangGraph, multi-agent systems)
+- Multi-agent architectures with **LangGraph** and **MCP**
 - **Go** for high-performance backend services
-- Advanced **Kubernetes** and GitOps with **ArgoCD**
+- **Kubernetes** GitOps with **ArgoCD**
 
 ---
 
-## 🌍 Languages
-
-| Language | Level |
-|----------|-------|
-| 🇫🇷 French | Fluent |
-| 🇬🇧 English | Professional |
-| 🇲🇦 Arabic | Native |
-
----
-
-## 📫 Connect with Me
-
-- **Email:** [saad.hdia@gmail.com](mailto:saad.hdia@gmail.com)
-- **GitHub:** [github.com/HdiaSaad](https://github.com/HdiaSaad)
-
----
+### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HdiaSaad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HdiaSaad&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HdiaSaad&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=HdiaSaad&theme=tokyonight&hide_border=true" />
 </p>
 
+---
+
+<details>
+<summary>📜 Certifications</summary>
+
+- Microsoft — **Windows Server Administration** (2013)
+- Microsoft — **HTML5 Application Development** (2014)
+- Microsoft — **Database Administration** (2016)
+
+</details>
+
+<p align="center"><i>Let's build something useful together — <a href="mailto:saad.hdia@gmail.com">get in touch</a>.</i></p>
