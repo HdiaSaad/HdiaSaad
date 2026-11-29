@@ -18,6 +18,7 @@
 - 🛠️ **8+ years** across software engineering, L2/L3 application support, databases and cloud infrastructure
 - 🚀 I design and ship **end-to-end SaaS** (healthcare, pharmacy, veterinary) at OasisNest
 - 🤖 I build **generative-AI systems**: LLM agents, RAG / GraphRAG pipelines, MCP servers, voice-model orchestration
+- 🛡️ **Bug bounty hunter**: web, API and mobile security on HackerOne, Bugcrowd and YesWeHack
 - 🧩 Comfortable from the ERP back office (Odoo, Sage X3) to the Kubernetes cluster
 - 🌍 Arabic (native) · French (fluent) · English (professional)
 
@@ -33,6 +34,31 @@
 | 🔌 **MCP Servers** | FastMCP servers giving LLM agents secure filesystem access and full control of **Blender** (AI-driven 3D scenes) | `Python` `FastMCP` `Blender` |
 | 📱 **Aytriqi** | Android app connecting users with local services & businesses | `React Native` `Firebase` |
 | 🍽️ **Alibaba Restaurant** | Restaurant website + QR digital menu | `React` `Express` `MongoDB` |
+
+---
+
+### 🛡️ Bug bounty & offensive security
+
+I hunt on public programs on **HackerOne**, **Bugcrowd** and **YesWeHack**, and I always follow scope rules and responsible disclosure.
+
+- 🌐 **Web & API**: IDOR / access control, auth & OAuth flows, SSRF, XSS, business logic, GraphQL
+- 📱 **Mobile**: Android APK reverse engineering (jadx, Frida, mitmproxy), traffic interception, finding exposed secrets and endpoints
+- 🤖 **AI-assisted hunting**: my own agent built on Claude Code + MCP, with deterministic scope checks, a recon pipeline (subfinder, httpx, katana, nuclei), browser automation and a strict validation gate before any report goes out
+- 🧪 **Lab**: Kali, Burp Suite, Docker-based tooling
+
+`Burp Suite` `Kali Linux` `nuclei` `subfinder` `httpx` `katana` `ffuf` `jadx` `Frida` `mitmproxy` `Playwright`
+
+---
+
+### 🔁 Always tinkering with
+
+- 🤖 **AI agents & MCP**: custom skills and MCP servers that let LLMs drive real tools
+- 🎨 **AI → 3D**: Claude-driven Blender pipelines for modeling, rigging and animating characters from references
+- 🧠 **RAG / GraphRAG**: semantic search and knowledge-graph retrieval over business documents
+- 🎯 **B2B lead intelligence**: OSINT-based prospect qualification tooling (Python)
+- 🔧 **Hardware**: Arduino projects (weather station with GUI, PC hardware monitor, mini games)
+- 🐕 **3D-printed animal mobility**: prosthetics, orthoses and carts for pets in Morocco
+- 🖥️ **Homelab**: self-hosted VPS, Tailscale, Docker and a Dell server rack
 
 ---
 
